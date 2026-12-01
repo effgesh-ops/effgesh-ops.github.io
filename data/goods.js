@@ -1,4 +1,13 @@
 /* Собрано tools/site_goods.py — руками не править. */
-window.GESH_GOODS = [];
-window.GESH_PULSE = {"listed": 44, "views": 14060, "contacts": 507, "favorites": 1237};
-window.GESH_GOODS_AT = "30.11.2026 18:00";
+window.GESH_GOODS = [
+  {
+    "name": "Playstation 5 Slim Disk",
+    "price": 79990,
+    "category": "Техника",
+    "views": 412,
+    "favorites": 33,
+    "image": "images/goods/playstation-5-slim.webp"
+  }
+];
+window.GESH_PULSE = {"listed": 44, "views": 14121, "contacts": 508, "favorites": 1240};
+window.GESH_GOODS_AT = "01.12.2026 18:00";
