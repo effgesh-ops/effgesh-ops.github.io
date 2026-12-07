@@ -4,10 +4,10 @@ window.GESH_GOODS = [
     "name": "Playstation 5 Slim Disk",
     "price": 79990,
     "category": "Техника",
-    "views": 430,
-    "favorites": 36,
+    "views": 457,
+    "favorites": 39,
     "image": "images/goods/playstation-5-slim.webp"
   }
 ];
-window.GESH_PULSE = {"listed": 44, "views": 14282, "contacts": 510, "favorites": 1257};
-window.GESH_GOODS_AT = "03.12.2026 11:00";
+window.GESH_PULSE = {"listed": 44, "views": 14619, "contacts": 518, "favorites": 1288};
+window.GESH_GOODS_AT = "07.12.2026 11:00";
