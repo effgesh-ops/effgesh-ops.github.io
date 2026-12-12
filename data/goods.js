@@ -10,4 +10,4 @@ window.GESH_GOODS = [
   }
 ];
 window.GESH_PULSE = {"listed": 44, "views": 14984, "contacts": 529, "favorites": 1323};
-window.GESH_GOODS_AT = "12.12.2026 11:00";
+window.GESH_GOODS_AT = "12.12.2026 18:00";
