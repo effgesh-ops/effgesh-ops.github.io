@@ -5,9 +5,9 @@ window.GESH_GOODS = [
     "price": 82990,
     "category": "Техника",
     "views": 593,
-    "favorites": 53,
+    "favorites": 54,
     "image": "images/goods/playstation-5-slim.webp"
   }
 ];
-window.GESH_PULSE = {"listed": 44, "views": 15685, "contacts": 544, "favorites": 1382};
-window.GESH_GOODS_AT = "19.12.2026 11:00";
+window.GESH_PULSE = {"listed": 44, "views": 15707, "contacts": 544, "favorites": 1384};
+window.GESH_GOODS_AT = "19.12.2026 18:00";
