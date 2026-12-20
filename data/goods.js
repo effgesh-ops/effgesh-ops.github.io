@@ -9,5 +9,5 @@ window.GESH_GOODS = [
     "image": "images/goods/playstation-5-slim.webp"
   }
 ];
-window.GESH_PULSE = {"listed": 44, "views": 15748, "contacts": 544, "favorites": 1388};
-window.GESH_GOODS_AT = "20.12.2026 11:00";
+window.GESH_PULSE = {"listed": 44, "views": 15749, "contacts": 544, "favorites": 1388};
+window.GESH_GOODS_AT = "20.12.2026 18:00";
