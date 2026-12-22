@@ -4,7 +4,7 @@ window.GESH_GOODS = [
     "name": "Европейская PlayStation 5 Slim Digital 825Gb",
     "price": 80990,
     "category": "Техника",
-    "views": 756,
+    "views": 760,
     "favorites": 68,
     "image": "images/goods/playstation-5-slim.webp",
     "price_from": true
@@ -18,5 +18,5 @@ window.GESH_GOODS = [
     "image": "images/goods/macbook-neo-silver.webp"
   }
 ];
-window.GESH_PULSE = {"listed": 46, "views": 16078, "contacts": 557, "favorites": 1428};
-window.GESH_GOODS_AT = "22.12.2026 11:00";
+window.GESH_PULSE = {"listed": 46, "views": 16109, "contacts": 558, "favorites": 1430};
+window.GESH_GOODS_AT = "22.12.2026 18:00";
