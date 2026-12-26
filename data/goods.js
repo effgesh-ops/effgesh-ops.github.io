@@ -10,5 +10,5 @@ window.GESH_GOODS = [
     "price_from": true
   }
 ];
-window.GESH_PULSE = {"listed": 46, "views": 16275, "contacts": 565, "favorites": 1451};
-window.GESH_GOODS_AT = "26.12.2026 11:00";
+window.GESH_PULSE = {"listed": 46, "views": 16276, "contacts": 565, "favorites": 1451};
+window.GESH_GOODS_AT = "26.12.2026 18:00";
